@@ -1,0 +1,14 @@
+/* Reseteo básico para que los tamaños no se desborden */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;                     /* Quita el margen blanco por defecto del navegador */
+  padding: 0;                    /* Espacio interior general (puedes poner ej. 20px) */
+  min-height: 100vh;             /* Ocupa al menos el 100% del alto de la pantalla */
+  font-family: Arial, sans-serif;/* Tipo de letra base */
+  line-height: 1.6;              /* Espaciado cómodo entre líneas de texto */
+  color: #222222;                /* Color de texto principal */
+  background-color: #f4f4f9;     /* Color de fondo de toda la página */
+}
